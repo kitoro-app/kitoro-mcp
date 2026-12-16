@@ -1,0 +1,3 @@
+[mcp_servers.kitoro]
+command = "/Applications/Kitoro.app/Contents/Helpers/kitoro"
+args = ["mcp"]

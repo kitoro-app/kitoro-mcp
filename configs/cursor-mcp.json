@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "kitoro": {
+      "command": "/Applications/Kitoro.app/Contents/Helpers/kitoro",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
